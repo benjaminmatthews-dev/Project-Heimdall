@@ -27,4 +27,4 @@ Runs LLM models on the local machine, such as the Gemma 2 model, which can be us
 ## MCP Server for Local Tools
 Allows AI agents to access facilities and services provided by the tools in this project
 
-
+# Triggering a new commit
